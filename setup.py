@@ -19,6 +19,7 @@ setup(
     entry_points={
         'console_scripts': [
             'camera_node     = fod_bot.camera_node:main',
+            'fake_camera     = fod_bot.fake_camera_node:main',
             'zone_detector   = fod_bot.zone_detector_node:main',
             'fod_detector    = fod_bot.fod_detector_node:main',
             'navigation_node = fod_bot.navigation_node:main',
